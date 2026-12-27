@@ -2,7 +2,7 @@
 
 I’m interested in how people choose a route, judge a claim, or weigh the cost of a decision.
 
-### [Kitsune Walk](https://github.com/JKang78/Kyoto_AI_lab_prototype) · [Try the demo](https://kitsunewalk.vercel.app/)
+### [Kitsune Walk](https://github.com/JKang78/kitsune-walk-kyoto) · [Try the demo](https://kitsunewalk.vercel.app/)
 
 Explore Kyoto on foot with a pixel fox as your guide. Pick one of nine walks, discover 33 stops, and collect stamps along the way. The prototype works in English and Japanese.
 
@@ -28,10 +28,14 @@ Find internships and research roles on employer job boards, review a shortlist, 
 
 *JavaScript · Chrome extension · GitHub Actions*
 
-### [The environmental cost of AI computing](https://github.com/JKang78/ss111-market-failure-graphs)
+### [The environmental cost of AI computing](https://github.com/JKang78/ai-compute-environmental-costs)
 
-Two diagrams show how the amount of computing people buy changes when prices reflect environmental costs. The [Python model](https://github.com/JKang78/ss111-market-failure-graphs/blob/main/ai_market_failure_graphs.py) uses illustrative assumptions and generates editable charts.
+Two diagrams show how the amount of computing people buy changes when prices reflect environmental costs. The [Python model](https://github.com/JKang78/ai-compute-environmental-costs/blob/main/ai_market_failure_graphs.py) uses illustrative assumptions and generates editable charts.
 
 ---
 
-[Product prototypes](https://github.com/JKang78/STARTUP) · [News projects](https://github.com/JKang78/knews) · [Trading backtests](https://github.com/JKang78/crypto-automated-trading-bot-) · [Next.js starter](https://github.com/JKang78/next-tailwind-shadcn) · [Python CLI starter](https://github.com/JKang78/hello-cli-starter)
+**Collections** · [Product prototypes](https://github.com/JKang78/product-prototypes) · [Korean news projects](https://github.com/JKang78/korean-news-projects)
+
+**Market research** · [ETF allocation](https://github.com/JKang78/ai-investor-paper) · [Kraken spot backtests](https://github.com/JKang78/crypto-automated-trading-bot-) · [Kraken margin strategy](https://github.com/JKang78/crypto-automated-trading-bot)
+
+**Starters** · [Next.js and Tailwind](https://github.com/JKang78/next-tailwind-shadcn) · [Python CLI](https://github.com/JKang78/hello-cli-starter)
