@@ -20,6 +20,14 @@ See how Korean outlets cover the same event. Compare headlines side by side, fil
 
 *Next.js · TypeScript · Tailwind CSS*
 
+For a look at how articles get grouped, see [Contrast News](https://github.com/JKang78/contrast-korean-news) and its RSS collection pipeline.
+
+### [Applydesk](https://github.com/JKang78/applydesk-job-search)
+
+Find internships and research roles on employer job boards, review a shortlist, and track applications in Chrome. A practice form lets you try autofill with fictional details.
+
+*JavaScript · Chrome extension · GitHub Actions*
+
 ### [The environmental cost of AI computing](https://github.com/JKang78/ss111-market-failure-graphs)
 
 Two diagrams show how the amount of computing people buy changes when prices reflect environmental costs. The [Python model](https://github.com/JKang78/ss111-market-failure-graphs/blob/main/ai_market_failure_graphs.py) uses illustrative assumptions and generates editable charts.
