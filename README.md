@@ -2,6 +2,14 @@
 
 I’m interested in how people choose a route, judge a claim, or weigh the cost of a decision.
 
+### Automated trading
+
+- **[Kraken spot bot](https://github.com/JKang78/crypto-automated-trading-bot-)** scans six cryptocurrencies and adjusts how much it buys based on how many rose over the past 28 days.
+- **[Kraken margin bot](https://github.com/JKang78/crypto-automated-trading-bot)** sizes trades in SOL, LINK, and DOGE based on the model’s confidence in each signal.
+- **[ETF allocation](https://github.com/JKang78/ai-investor-paper)** compares four US ETFs with cash, factoring in trading costs. The default backtest uses synthetic prices.
+
+*Python · GitHub Actions*
+
 ### [Kitsune Walk](https://github.com/JKang78/kitsune-walk-kyoto) · [Try the demo](https://kitsunewalk.vercel.app/)
 
 Explore Kyoto on foot with a pixel fox as your guide. Pick one of nine walks, discover 33 stops, and collect stamps along the way. The prototype works in English and Japanese.
@@ -35,7 +43,5 @@ Two diagrams show how the amount of computing people buy changes when prices ref
 ---
 
 **Collections** · [Product prototypes](https://github.com/JKang78/product-prototypes) · [Korean news projects](https://github.com/JKang78/korean-news-projects)
-
-**Market research** · [ETF allocation](https://github.com/JKang78/ai-investor-paper) · [Kraken spot backtests](https://github.com/JKang78/crypto-automated-trading-bot-) · [Kraken margin strategy](https://github.com/JKang78/crypto-automated-trading-bot)
 
 **Starters** · [Next.js and Tailwind](https://github.com/JKang78/next-tailwind-shadcn) · [Python CLI](https://github.com/JKang78/hello-cli-starter)
